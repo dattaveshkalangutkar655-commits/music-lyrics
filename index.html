@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123047">
+  <title>Car Companion</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark" aria-hidden="true">↗</div>
+    <div><p class="eyebrow">A calmer car journey</p><h1>Car Companion</h1></div>
+  </header>
+
+  <main>
+    <section class="notice" role="note">
+      <strong>Park first.</strong> Please don’t use or read this app while driving. Ask a passenger to help, or pull over somewhere safe.
+    </section>
+
+    <section class="welcome card">
+      <p class="eyebrow">YOUR JOURNEY, MADE EASIER</p>
+      <h2>Small things can make a big difference.</h2>
+      <p>Prepare for a trip, remember where you parked, and know what to do if you need help.</p>
+    </section>
+
+    <section class="card" aria-labelledby="checklist-title">
+      <div class="section-heading"><div><p class="eyebrow">BEFORE YOU GO</p><h2 id="checklist-title">Quick safety check</h2></div><button class="text-button" id="reset-checklist" type="button">Reset</button></div>
+      <p class="muted">A reminder list—not a substitute for your vehicle manual or professional advice.</p>
+      <div class="checklist" id="checklist">
+        <label><input type="checkbox" data-key="seatbelt"> Everyone is buckled up</label>
+        <label><input type="checkbox" data-key="route"> Route and directions are set before moving</label>
+        <label><input type="checkbox" data-key="phone"> Phone is put away or mounted hands-free</label>
+        <label><input type="checkbox" data-key="mirrors"> Mirrors and surroundings are checked</label>
+        <label><input type="checkbox" data-key="needs"> Children, pets, and passengers are ready</label>
+      </div>
+      <p class="progress" id="check-progress" aria-live="polite"></p>
+    </section>
+
+    <section class="card" aria-labelledby="parking-title">
+      <p class="eyebrow">WHEN YOU PARK</p><h2 id="parking-title">Remember your parking spot</h2>
+      <p class="muted">Save a note such as “Level 2, blue section.” This stays in this browser on this device.</p>
+      <label class="field-label" for="parking-note">Parking note</label>
+      <div class="input-row"><input id="parking-note" type="text" maxlength="120" placeholder="e.g. Level 2, near the north elevator"><button id="save-parking" type="button">Save</button></div>
+      <p class="status" id="parking-status" aria-live="polite"></p>
+      <button class="text-button danger" id="clear-parking" type="button">Clear saved note</button>
+    </section>
+
+    <section class="card" aria-labelledby="help-title">
+      <p class="eyebrow">IF YOU NEED HELP</p><h2 id="help-title">Roadside reminder</h2>
+      <ol class="steps">
+        <li>If possible, move to a safe place away from traffic and turn on hazard lights.</li>
+        <li>Stay aware of traffic. Follow your vehicle manual and local emergency guidance.</li>
+        <li>Contact local emergency services if anyone is in immediate danger. Otherwise, contact your roadside-assistance provider or a trusted person.</li>
+      </ol>
+      <p class="small-print">Emergency numbers and roadside services vary by location. This app does not contact services or replace professional advice.</p>
+    </section>
+    <footer>Car Companion · Your notes stay on this device.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
